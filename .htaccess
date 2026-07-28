@@ -1,0 +1,7 @@
+# ディレクトリ一覧表示の禁止
+Options -Indexes
+
+# 直接アクセスされた場合は Public/ へリダイレクト
+RewriteEngine On
+RewriteRule ^$ Public/ [L]
+RewriteRule (.*) Public/$1 [L]

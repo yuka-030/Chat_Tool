@@ -1,0 +1,160 @@
+@charset "UTF-8";
+
+/* =========================================
+   共通スタイル
+   すべてのページで最初に読み込む
+   ========================================= */
+
+:root {
+  --primary-green: #8b9d63;
+  --secondary-beige: #e9c88d;
+  --background: #f9f4ec;
+  --text: #6a4a36;
+  --accent-red: #d95a45;
+  --border: #d8ccb7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--background);
+  font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+  color: var(--text);
+}
+
+h1 {
+  font-size: 1.6rem;
+}
+
+/* =========================================
+   メッセージ表示
+   ========================================= */
+
+.error-message {
+  background-color: #fdecea;
+  color: var(--accent-red);
+  border: 1px solid var(--accent-red);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.success-message {
+  background-color: #eef3e4;
+  color: var(--primary-green);
+  border: 1px solid var(--primary-green);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+/* =========================================
+   フォーム
+   ========================================= */
+
+.field {
+  margin-bottom: 20px;
+}
+
+.field label {
+  display: block;
+  font-size: 1rem;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="password"],
+.field textarea {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  color: var(--text);
+  background-color: #fff;
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--primary-green);
+}
+
+/* =========================================
+   ボタン
+   ========================================= */
+
+.btn-submit {
+  display: block;
+  width: 100%;
+  margin-top: 50px;
+  padding: 16px 24px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: var(--background);
+  background-color: var(--primary-green);
+  border: none;
+  /* 吹き出しの「しっぽ」を意識した非対称な角丸 */
+  border-radius: 24px 24px 24px 4px;
+  box-shadow: 0 4px 0 var(--text);
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.btn-submit:hover {
+  background-color: var(--text);
+}
+
+.btn-submit:active {
+  transform: scale(0.98);
+}
+
+/* =========================================
+   共通リンク
+   ========================================= */
+
+.back-link {
+  display: block;
+  text-align: center;
+  margin-top: 80px;
+  font-size: 1rem;
+  color: var(--text);
+  text-decoration: none;
+  opacity: 0.8;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   ページ見出し
+   ========================================= */
+
+.page-title {
+  font-size: 20px;
+  margin: 0 0 20px;
+}
+
+/* =========================================
+   フォーカス時の枠線（全ページ共通）
+   ブラウザ標準の黒い outline を消して茶色の枠に統一
+   ========================================= */
+
+body input:focus,
+body textarea:focus,
+body select:focus {
+  outline: none;
+  border-color: var(--text);
+}

@@ -1,0 +1,12 @@
+# Public/ 以下をドキュメントルールにした前提の最小設定例
+Options -Indexes
+
+RewriteEngine On
+
+# 既存ファイル/ディレクトリは素通り
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# それ以外は index.php に委譲 (/foo/bar → index.php?url=foo/bar)
+RewriteRule ^ index.php?url=%{REQUEST_URI} [QSA,L]

@@ -1,0 +1,20 @@
+<?php
+
+/**
+ * データベース接続設定の雛形
+ *
+ * このファイルを config.php としてコピーし、
+ * 自分の環境に合わせて値を書き換えてください。
+ *
+ *   copy config.example.php config.php   (Windows)
+ *   cp   config.example.php config.php   (Mac / Linux)
+ *
+ * config.php は .gitignore で除外しているのでコミットされません。
+ */
+
+return [
+    'dsn' => 'mysql:host=localhost;dbname=chat_tool;charset=utf8',
+    'dbname' => 'chat_tool',
+    'user' => 'root',
+    'password' => '',
+];
